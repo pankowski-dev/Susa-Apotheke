@@ -1,0 +1,25 @@
+{
+  "name": "susa-apotheke",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pankowski-dev/Susa-Apotheke.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pankowski-dev/Susa-Apotheke/issues"
+  },
+  "homepage": "https://github.com/pankowski-dev/Susa-Apotheke#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.98.0"
+  }
+}
